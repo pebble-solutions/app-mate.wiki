@@ -1,0 +1,1 @@
+Mate est une application qui permet de collecter des informations basées sur des activités directement auprès de personne.
